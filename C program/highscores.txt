@@ -1,0 +1,5 @@
+# High Scores - Melody Guessing Battle
+# Format: Name|Score|Wins|GamesPlayed
+
+HMET|51|0|1
+AYSE|87|1|1
